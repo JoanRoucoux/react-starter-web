@@ -1,6 +1,6 @@
 import eslintReact from '@eslint-react/eslint-plugin';
 import eslint from '@eslint/js';
-import sheriff from '@softarc/eslint-plugin-sheriff';
+import sheriff from '@sheriff-arch/eslint-plugin-sheriff';
 import jsxA11y from 'eslint-plugin-jsx-a11y';
 import prettierRecommended from 'eslint-plugin-prettier/recommended';
 import reactHooks from 'eslint-plugin-react-hooks';
